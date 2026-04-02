@@ -1,0 +1,1502 @@
+[
+  {
+    "name": "Cook Islands",
+    "code": "CK",
+    "population": 15040,
+    "area": 236
+  },
+  {
+    "name": "Guinea",
+    "code": "GN",
+    "population": 14363931,
+    "area": 245857
+  },
+  {
+    "name": "Christmas Island",
+    "code": "CX",
+    "population": 1692,
+    "area": 135
+  },
+  {
+    "name": "Togo",
+    "code": "TG",
+    "population": 8095498,
+    "area": 56785
+  },
+  {
+    "name": "Taiwan",
+    "code": "TW",
+    "population": 23317031,
+    "area": 36197
+  },
+  {
+    "name": "Kyrgyzstan",
+    "code": "KG",
+    "population": 7281800,
+    "area": 199951
+  },
+  {
+    "name": "Suriname",
+    "code": "SR",
+    "population": 616500,
+    "area": 163820
+  },
+  {
+    "name": "Dominican Republic",
+    "code": "DO",
+    "population": 10771504,
+    "area": 48671
+  },
+  {
+    "name": "Guatemala",
+    "code": "GT",
+    "population": 18079810,
+    "area": 108889
+  },
+  {
+    "name": "Algeria",
+    "code": "DZ",
+    "population": 47400000,
+    "area": 2381741
+  },
+  {
+    "name": "Ukraine",
+    "code": "UA",
+    "population": 32862000,
+    "area": 603550
+  },
+  {
+    "name": "Saint Kitts and Nevis",
+    "code": "KN",
+    "population": 51320,
+    "area": 261
+  },
+  {
+    "name": "Croatia",
+    "code": "HR",
+    "population": 3866233,
+    "area": 56594
+  },
+  {
+    "name": "Equatorial Guinea",
+    "code": "GQ",
+    "population": 1668768,
+    "area": 28051
+  },
+  {
+    "name": "Panama",
+    "code": "PA",
+    "population": 4064780,
+    "area": 75417
+  },
+  {
+    "name": "Belgium",
+    "code": "BE",
+    "population": 11825551,
+    "area": 30528
+  },
+  {
+    "name": "Bouvet Island",
+    "code": "BV",
+    "population": 0,
+    "area": 49
+  },
+  {
+    "name": "Rwanda",
+    "code": "RW",
+    "population": 14104969,
+    "area": 26338
+  },
+  {
+    "name": "French Southern and Antarctic Lands",
+    "code": "TF",
+    "population": 400,
+    "area": 7747
+  },
+  {
+    "name": "Cape Verde",
+    "code": "CV",
+    "population": 491233,
+    "area": 4033
+  },
+  {
+    "name": "South Korea",
+    "code": "KR",
+    "population": 51159889,
+    "area": 100210
+  },
+  {
+    "name": "Guam",
+    "code": "GU",
+    "population": 153836,
+    "area": 549
+  },
+  {
+    "name": "Andorra",
+    "code": "AD",
+    "population": 88406,
+    "area": 468
+  },
+  {
+    "name": "Senegal",
+    "code": "SN",
+    "population": 18593258,
+    "area": 196722
+  },
+  {
+    "name": "Uruguay",
+    "code": "UY",
+    "population": 3499451,
+    "area": 181034
+  },
+  {
+    "name": "Republic of the Congo",
+    "code": "CG",
+    "population": 6142180,
+    "area": 342000
+  },
+  {
+    "name": "Namibia",
+    "code": "NA",
+    "population": 3022401,
+    "area": 825615
+  },
+  {
+    "name": "Singapore",
+    "code": "SG",
+    "population": 6110200,
+    "area": 710
+  },
+  {
+    "name": "Finland",
+    "code": "FI",
+    "population": 5650325,
+    "area": 338455
+  },
+  {
+    "name": "Egypt",
+    "code": "EG",
+    "population": 107271260,
+    "area": 1002450
+  },
+  {
+    "name": "Palau",
+    "code": "PW",
+    "population": 16733,
+    "area": 459
+  },
+  {
+    "name": "American Samoa",
+    "code": "AS",
+    "population": 49710,
+    "area": 199
+  },
+  {
+    "name": "Antigua and Barbuda",
+    "code": "AG",
+    "population": 103603,
+    "area": 442
+  },
+  {
+    "name": "Seychelles",
+    "code": "SC",
+    "population": 122729,
+    "area": 452
+  },
+  {
+    "name": "Kuwait",
+    "code": "KW",
+    "population": 4881254,
+    "area": 17818
+  },
+  {
+    "name": "Greece",
+    "code": "GR",
+    "population": 10400720,
+    "area": 131990
+  },
+  {
+    "name": "Kiribati",
+    "code": "KI",
+    "population": 120740,
+    "area": 811
+  },
+  {
+    "name": "Cyprus",
+    "code": "CY",
+    "population": 1442614,
+    "area": 9251
+  },
+  {
+    "name": "Mali",
+    "code": "ML",
+    "population": 22395489,
+    "area": 1240192
+  },
+  {
+    "name": "Bermuda",
+    "code": "BM",
+    "population": 64055,
+    "area": 54
+  },
+  {
+    "name": "Greenland",
+    "code": "GL",
+    "population": 56542,
+    "area": 2166086
+  },
+  {
+    "name": "Eritrea",
+    "code": "ER",
+    "population": 3607000,
+    "area": 117600
+  },
+  {
+    "name": "Tanzania",
+    "code": "TZ",
+    "population": 68153004,
+    "area": 947303
+  },
+  {
+    "name": "Vietnam",
+    "code": "VN",
+    "population": 101343800,
+    "area": 331212
+  },
+  {
+    "name": "Chad",
+    "code": "TD",
+    "population": 19340757,
+    "area": 1284000
+  },
+  {
+    "name": "Ivory Coast",
+    "code": "CI",
+    "population": 31719275,
+    "area": 322463
+  },
+  {
+    "name": "Georgia",
+    "code": "GE",
+    "population": 4000921,
+    "area": 69700
+  },
+  {
+    "name": "Isle of Man",
+    "code": "IM",
+    "population": 84530,
+    "area": 572
+  },
+  {
+    "name": "South Georgia",
+    "code": "GS",
+    "population": 0,
+    "area": 3903
+  },
+  {
+    "name": "Bolivia",
+    "code": "BO",
+    "population": 11365333,
+    "area": 1098581
+  },
+  {
+    "name": "United States Minor Outlying Islands",
+    "code": "UM",
+    "population": 0,
+    "area": 34.2
+  },
+  {
+    "name": "Denmark",
+    "code": "DK",
+    "population": 6011488,
+    "area": 43094
+  },
+  {
+    "name": "Turkmenistan",
+    "code": "TM",
+    "population": 7057841,
+    "area": 488100
+  },
+  {
+    "name": "Niger",
+    "code": "NE",
+    "population": 26312034,
+    "area": 1267000
+  },
+  {
+    "name": "Micronesia",
+    "code": "FM",
+    "population": 105564,
+    "area": 702
+  },
+  {
+    "name": "Jersey",
+    "code": "JE",
+    "population": 103267,
+    "area": 116
+  },
+  {
+    "name": "Cayman Islands",
+    "code": "KY",
+    "population": 84738,
+    "area": 264
+  },
+  {
+    "name": "Liechtenstein",
+    "code": "LI",
+    "population": 40900,
+    "area": 160
+  },
+  {
+    "name": "Bosnia and Herzegovina",
+    "code": "BA",
+    "population": 3422000,
+    "area": 51209
+  },
+  {
+    "name": "France",
+    "code": "FR",
+    "population": 66351959,
+    "area": 543908
+  },
+  {
+    "name": "French Polynesia",
+    "code": "PF",
+    "population": 279500,
+    "area": 4167
+  },
+  {
+    "name": "Kazakhstan",
+    "code": "KZ",
+    "population": 20426568,
+    "area": 2724900
+  },
+  {
+    "name": "Angola",
+    "code": "AO",
+    "population": 36170961,
+    "area": 1246700
+  },
+  {
+    "name": "New Zealand",
+    "code": "NZ",
+    "population": 5324700,
+    "area": 268838
+  },
+  {
+    "name": "Puerto Rico",
+    "code": "PR",
+    "population": 3203295,
+    "area": 8870
+  },
+  {
+    "name": "Saudi Arabia",
+    "code": "SA",
+    "population": 35300280,
+    "area": 2149690
+  },
+  {
+    "name": "Montenegro",
+    "code": "ME",
+    "population": 623327,
+    "area": 13812
+  },
+  {
+    "name": "South Africa",
+    "code": "ZA",
+    "population": 63100945,
+    "area": 1221037
+  },
+  {
+    "name": "Pakistan",
+    "code": "PK",
+    "population": 241499431,
+    "area": 796095
+  },
+  {
+    "name": "Sri Lanka",
+    "code": "LK",
+    "population": 21763170,
+    "area": 65610
+  },
+  {
+    "name": "Cameroon",
+    "code": "CM",
+    "population": 29442327,
+    "area": 475442
+  },
+  {
+    "name": "Guernsey",
+    "code": "GG",
+    "population": 64781,
+    "area": 78
+  },
+  {
+    "name": "Liberia",
+    "code": "LR",
+    "population": 5248621,
+    "area": 111369
+  },
+  {
+    "name": "United Arab Emirates",
+    "code": "AE",
+    "population": 11294243,
+    "area": 83600
+  },
+  {
+    "name": "Switzerland",
+    "code": "CH",
+    "population": 9082848,
+    "area": 41284
+  },
+  {
+    "name": "Hungary",
+    "code": "HU",
+    "population": 9539502,
+    "area": 93028
+  },
+  {
+    "name": "Libya",
+    "code": "LY",
+    "population": 7459000,
+    "area": 1759540
+  },
+  {
+    "name": "Vanuatu",
+    "code": "VU",
+    "population": 321409,
+    "area": 12189
+  },
+  {
+    "name": "Wallis and Futuna",
+    "code": "WF",
+    "population": 11620,
+    "area": 142
+  },
+  {
+    "name": "Saint Lucia",
+    "code": "LC",
+    "population": 184100,
+    "area": 616
+  },
+  {
+    "name": "Central African Republic",
+    "code": "CF",
+    "population": 6470307,
+    "area": 622984
+  },
+  {
+    "name": "Tajikistan",
+    "code": "TJ",
+    "population": 10499000,
+    "area": 143100
+  },
+  {
+    "name": "Ireland",
+    "code": "IE",
+    "population": 5458600,
+    "area": 70273
+  },
+  {
+    "name": "New Caledonia",
+    "code": "NC",
+    "population": 264596,
+    "area": 18575
+  },
+  {
+    "name": "Yemen",
+    "code": "YE",
+    "population": 32684503,
+    "area": 527968
+  },
+  {
+    "name": "Faroe Islands",
+    "code": "FO",
+    "population": 54885,
+    "area": 1393
+  },
+  {
+    "name": "Cuba",
+    "code": "CU",
+    "population": 9748007,
+    "area": 109884
+  },
+  {
+    "name": "Azerbaijan",
+    "code": "AZ",
+    "population": 10241722,
+    "area": 86600
+  },
+  {
+    "name": "Solomon Islands",
+    "code": "SB",
+    "population": 750325,
+    "area": 28896
+  },
+  {
+    "name": "Jamaica",
+    "code": "JM",
+    "population": 2825544,
+    "area": 10991
+  },
+  {
+    "name": "Morocco",
+    "code": "MA",
+    "population": 36828330,
+    "area": 446550
+  },
+  {
+    "name": "Trinidad and Tobago",
+    "code": "TT",
+    "population": 1367764,
+    "area": 5130
+  },
+  {
+    "name": "Mayotte",
+    "code": "YT",
+    "population": 320901,
+    "area": 374
+  },
+  {
+    "name": "Niue",
+    "code": "NU",
+    "population": 1681,
+    "area": 260
+  },
+  {
+    "name": "Belize",
+    "code": "BZ",
+    "population": 417634,
+    "area": 22966
+  },
+  {
+    "name": "China",
+    "code": "CN",
+    "population": 1408280000,
+    "area": 9706961
+  },
+  {
+    "name": "Samoa",
+    "code": "WS",
+    "population": 205557,
+    "area": 2842
+  },
+  {
+    "name": "British Virgin Islands",
+    "code": "VG",
+    "population": 39471,
+    "area": 151
+  },
+  {
+    "name": "Sudan",
+    "code": "SD",
+    "population": 51662000,
+    "area": 1886068
+  },
+  {
+    "name": "Norfolk Island",
+    "code": "NF",
+    "population": 2188,
+    "area": 36
+  },
+  {
+    "name": "Slovakia",
+    "code": "SK",
+    "population": 5413813,
+    "area": 49037
+  },
+  {
+    "name": "Burundi",
+    "code": "BI",
+    "population": 12332788,
+    "area": 27834
+  },
+  {
+    "name": "Marshall Islands",
+    "code": "MH",
+    "population": 42418,
+    "area": 181
+  },
+  {
+    "name": "Austria",
+    "code": "AT",
+    "population": 9200931,
+    "area": 83871
+  },
+  {
+    "name": "Mozambique",
+    "code": "MZ",
+    "population": 34090466,
+    "area": 801590
+  },
+  {
+    "name": "Saint Vincent and the Grenadines",
+    "code": "VC",
+    "population": 110872,
+    "area": 389
+  },
+  {
+    "name": "Papua New Guinea",
+    "code": "PG",
+    "population": 11781559,
+    "area": 462840
+  },
+  {
+    "name": "Turkey",
+    "code": "TR",
+    "population": 85664944,
+    "area": 783562
+  },
+  {
+    "name": "Kosovo",
+    "code": "XK",
+    "population": 1585566,
+    "area": 10908
+  },
+  {
+    "name": "Grenada",
+    "code": "GD",
+    "population": 109021,
+    "area": 344
+  },
+  {
+    "name": "Cambodia",
+    "code": "KH",
+    "population": 17577760,
+    "area": 181035
+  },
+  {
+    "name": "Portugal",
+    "code": "PT",
+    "population": 10749635,
+    "area": 92090
+  },
+  {
+    "name": "United Kingdom",
+    "code": "GB",
+    "population": 69281437,
+    "area": 244376
+  },
+  {
+    "name": "Nigeria",
+    "code": "NG",
+    "population": 223800000,
+    "area": 923768
+  },
+  {
+    "name": "Anguilla",
+    "code": "AI",
+    "population": 16010,
+    "area": 91
+  },
+  {
+    "name": "Northern Mariana Islands",
+    "code": "MP",
+    "population": 47329,
+    "area": 464
+  },
+  {
+    "name": "Israel",
+    "code": "IL",
+    "population": 10134800,
+    "area": 21937
+  },
+  {
+    "name": "French Guiana",
+    "code": "GF",
+    "population": 292354,
+    "area": 83534
+  },
+  {
+    "name": "Lebanon",
+    "code": "LB",
+    "population": 5490000,
+    "area": 10452
+  },
+  {
+    "name": "Japan",
+    "code": "JP",
+    "population": 123210000,
+    "area": 377930
+  },
+  {
+    "name": "Gambia",
+    "code": "GM",
+    "population": 2422712,
+    "area": 10689
+  },
+  {
+    "name": "Saint Martin",
+    "code": "MF",
+    "population": 31496,
+    "area": 53
+  },
+  {
+    "name": "Guinea-Bissau",
+    "code": "GW",
+    "population": 1781308,
+    "area": 36125
+  },
+  {
+    "name": "Laos",
+    "code": "LA",
+    "population": 7647000,
+    "area": 236800
+  },
+  {
+    "name": "North Macedonia",
+    "code": "MK",
+    "population": 1822612,
+    "area": 25713
+  },
+  {
+    "name": "Qatar",
+    "code": "QA",
+    "population": 3173024,
+    "area": 11586
+  },
+  {
+    "name": "Zambia",
+    "code": "ZM",
+    "population": 19693423,
+    "area": 752612
+  },
+  {
+    "name": "Barbados",
+    "code": "BB",
+    "population": 267800,
+    "area": 430
+  },
+  {
+    "name": "Vatican City",
+    "code": "VA",
+    "population": 882,
+    "area": 0.49
+  },
+  {
+    "name": "Italy",
+    "code": "IT",
+    "population": 58927633,
+    "area": 301336
+  },
+  {
+    "name": "Comoros",
+    "code": "KM",
+    "population": 919901,
+    "area": 1862
+  },
+  {
+    "name": "Albania",
+    "code": "AL",
+    "population": 2363314,
+    "area": 28748
+  },
+  {
+    "name": "Gibraltar",
+    "code": "GI",
+    "population": 38000,
+    "area": 6
+  },
+  {
+    "name": "Mongolia",
+    "code": "MN",
+    "population": 3544835,
+    "area": 1564110
+  },
+  {
+    "name": "Tonga",
+    "code": "TO",
+    "population": 100179,
+    "area": 747
+  },
+  {
+    "name": "Madagascar",
+    "code": "MG",
+    "population": 31727042,
+    "area": 587041
+  },
+  {
+    "name": "Saint Pierre and Miquelon",
+    "code": "PM",
+    "population": 5819,
+    "area": 242
+  },
+  {
+    "name": "Saint Helena, Ascension and Tristan da Cunha",
+    "code": "SH",
+    "population": 5651,
+    "area": 394
+  },
+  {
+    "name": "Monaco",
+    "code": "MC",
+    "population": 38423,
+    "area": 2.02
+  },
+  {
+    "name": "Brazil",
+    "code": "BR",
+    "population": 213421037,
+    "area": 8515767
+  },
+  {
+    "name": "Australia",
+    "code": "AU",
+    "population": 27536874,
+    "area": 7692024
+  },
+  {
+    "name": "Guyana",
+    "code": "GY",
+    "population": 772975,
+    "area": 214969
+  },
+  {
+    "name": "Slovenia",
+    "code": "SI",
+    "population": 2130638,
+    "area": 20273
+  },
+  {
+    "name": "San Marino",
+    "code": "SM",
+    "population": 34132,
+    "area": 61
+  },
+  {
+    "name": "Tokelau",
+    "code": "TK",
+    "population": 2608,
+    "area": 12
+  },
+  {
+    "name": "Palestine",
+    "code": "PS",
+    "population": 5483450,
+    "area": 6220
+  },
+  {
+    "name": "Bhutan",
+    "code": "BT",
+    "population": 784043,
+    "area": 38394
+  },
+  {
+    "name": "Sint Maarten",
+    "code": "SX",
+    "population": 41349,
+    "area": 34
+  },
+  {
+    "name": "Philippines",
+    "code": "PH",
+    "population": 114123600,
+    "area": 342353
+  },
+  {
+    "name": "Chile",
+    "code": "CL",
+    "population": 20206953,
+    "area": 756102
+  },
+  {
+    "name": "Martinique",
+    "code": "MQ",
+    "population": 349925,
+    "area": 1128
+  },
+  {
+    "name": "Haiti",
+    "code": "HT",
+    "population": 11867032,
+    "area": 27750
+  },
+  {
+    "name": "Heard Island and McDonald Islands",
+    "code": "HM",
+    "population": 0,
+    "area": 412
+  },
+  {
+    "name": "Antarctica",
+    "code": "AQ",
+    "population": 1300,
+    "area": 14000000
+  },
+  {
+    "name": "São Tomé and Príncipe",
+    "code": "ST",
+    "population": 209607,
+    "area": 964
+  },
+  {
+    "name": "Macau",
+    "code": "MO",
+    "population": 685900,
+    "area": 30
+  },
+  {
+    "name": "Mauritius",
+    "code": "MU",
+    "population": 1243741,
+    "area": 2040
+  },
+  {
+    "name": "Bahrain",
+    "code": "BH",
+    "population": 1594654,
+    "area": 765
+  },
+  {
+    "name": "Mexico",
+    "code": "MX",
+    "population": 130575786,
+    "area": 1964375
+  },
+  {
+    "name": "Pitcairn Islands",
+    "code": "PN",
+    "population": 35,
+    "area": 47
+  },
+  {
+    "name": "Argentina",
+    "code": "AR",
+    "population": 46735004,
+    "area": 2780400
+  },
+  {
+    "name": "Nepal",
+    "code": "NP",
+    "population": 29911840,
+    "area": 147181
+  },
+  {
+    "name": "Sweden",
+    "code": "SE",
+    "population": 10605098,
+    "area": 450295
+  },
+  {
+    "name": "Sierra Leone",
+    "code": "SL",
+    "population": 9077691,
+    "area": 71740
+  },
+  {
+    "name": "Eswatini",
+    "code": "SZ",
+    "population": 1235549,
+    "area": 17364
+  },
+  {
+    "name": "Spain",
+    "code": "ES",
+    "population": 49315949,
+    "area": 505992
+  },
+  {
+    "name": "Colombia",
+    "code": "CO",
+    "population": 53057212,
+    "area": 1141748
+  },
+  {
+    "name": "Turks and Caicos Islands",
+    "code": "TC",
+    "population": 50828,
+    "area": 948
+  },
+  {
+    "name": "Djibouti",
+    "code": "DJ",
+    "population": 1066809,
+    "area": 23200
+  },
+  {
+    "name": "Nauru",
+    "code": "NR",
+    "population": 11680,
+    "area": 21
+  },
+  {
+    "name": "El Salvador",
+    "code": "SV",
+    "population": 6029976,
+    "area": 21041
+  },
+  {
+    "name": "Åland Islands",
+    "code": "AX",
+    "population": 30654,
+    "area": 1580
+  },
+  {
+    "name": "Guadeloupe",
+    "code": "GP",
+    "population": 378561,
+    "area": 1628
+  },
+  {
+    "name": "Honduras",
+    "code": "HN",
+    "population": 9892632,
+    "area": 112492
+  },
+  {
+    "name": "Kenya",
+    "code": "KE",
+    "population": 53330978,
+    "area": 580367
+  },
+  {
+    "name": "Malta",
+    "code": "MT",
+    "population": 574250,
+    "area": 316
+  },
+  {
+    "name": "Latvia",
+    "code": "LV",
+    "population": 1829000,
+    "area": 64559
+  },
+  {
+    "name": "Gabon",
+    "code": "GA",
+    "population": 2469296,
+    "area": 267668
+  },
+  {
+    "name": "Hong Kong",
+    "code": "HK",
+    "population": 7527500,
+    "area": 1104
+  },
+  {
+    "name": "Svalbard and Jan Mayen",
+    "code": "SJ",
+    "population": 2530,
+    "area": 61399
+  },
+  {
+    "name": "Tuvalu",
+    "code": "TV",
+    "population": 10643,
+    "area": 26
+  },
+  {
+    "name": "Timor-Leste",
+    "code": "TL",
+    "population": 1391221,
+    "area": 14874
+  },
+  {
+    "name": "Western Sahara",
+    "code": "EH",
+    "population": 600904,
+    "area": 266000
+  },
+  {
+    "name": "Lesotho",
+    "code": "LS",
+    "population": 2116427,
+    "area": 30355
+  },
+  {
+    "name": "United States",
+    "code": "US",
+    "population": 340110988,
+    "area": 9525067
+  },
+  {
+    "name": "Thailand",
+    "code": "TH",
+    "population": 65859640,
+    "area": 513120
+  },
+  {
+    "name": "British Indian Ocean Territory",
+    "code": "IO",
+    "population": 0,
+    "area": 60
+  },
+  {
+    "name": "India",
+    "code": "IN",
+    "population": 1417492000,
+    "area": 3287263
+  },
+  {
+    "name": "Lithuania",
+    "code": "LT",
+    "population": 2894886,
+    "area": 65300
+  },
+  {
+    "name": "Montserrat",
+    "code": "MS",
+    "population": 4386,
+    "area": 102
+  },
+  {
+    "name": "Zimbabwe",
+    "code": "ZW",
+    "population": 17073087,
+    "area": 390757
+  },
+  {
+    "name": "Falkland Islands",
+    "code": "FK",
+    "population": 3662,
+    "area": 12173
+  },
+  {
+    "name": "Maldives",
+    "code": "MV",
+    "population": 515132,
+    "area": 300
+  },
+  {
+    "name": "Tunisia",
+    "code": "TN",
+    "population": 11972169,
+    "area": 163610
+  },
+  {
+    "name": "Estonia",
+    "code": "EE",
+    "population": 1369995,
+    "area": 45227
+  },
+  {
+    "name": "Bangladesh",
+    "code": "BD",
+    "population": 169828911,
+    "area": 147570
+  },
+  {
+    "name": "Uzbekistan",
+    "code": "UZ",
+    "population": 37859698,
+    "area": 447400
+  },
+  {
+    "name": "Ghana",
+    "code": "GH",
+    "population": 33742380,
+    "area": 238533
+  },
+  {
+    "name": "Norway",
+    "code": "NO",
+    "population": 5606944,
+    "area": 386224
+  },
+  {
+    "name": "Somalia",
+    "code": "SO",
+    "population": 19655000,
+    "area": 637657
+  },
+  {
+    "name": "Bahamas",
+    "code": "BS",
+    "population": 398165,
+    "area": 13943
+  },
+  {
+    "name": "Oman",
+    "code": "OM",
+    "population": 5343630,
+    "area": 309500
+  },
+  {
+    "name": "Luxembourg",
+    "code": "LU",
+    "population": 681973,
+    "area": 2586
+  },
+  {
+    "name": "Iraq",
+    "code": "IQ",
+    "population": 46118793,
+    "area": 438317
+  },
+  {
+    "name": "United States Virgin Islands",
+    "code": "VI",
+    "population": 87146,
+    "area": 347
+  },
+  {
+    "name": "Mauritania",
+    "code": "MR",
+    "population": 4927532,
+    "area": 1030700
+  },
+  {
+    "name": "Canada",
+    "code": "CA",
+    "population": 41651653,
+    "area": 9984670
+  },
+  {
+    "name": "Myanmar",
+    "code": "MM",
+    "population": 51316756,
+    "area": 676578
+  },
+  {
+    "name": "Malaysia",
+    "code": "MY",
+    "population": 34231700,
+    "area": 330803
+  },
+  {
+    "name": "Cocos (Keeling) Islands",
+    "code": "CC",
+    "population": 593,
+    "area": 14
+  },
+  {
+    "name": "Caribbean Netherlands",
+    "code": "BQ",
+    "population": 31980,
+    "area": 328
+  },
+  {
+    "name": "Uganda",
+    "code": "UG",
+    "population": 45905417,
+    "area": 241550
+  },
+  {
+    "name": "Iran",
+    "code": "IR",
+    "population": 85961000,
+    "area": 1648195
+  },
+  {
+    "name": "Curaçao",
+    "code": "CW",
+    "population": 156115,
+    "area": 444
+  },
+  {
+    "name": "Romania",
+    "code": "RO",
+    "population": 19036031,
+    "area": 238391
+  },
+  {
+    "name": "Syria",
+    "code": "SY",
+    "population": 25620000,
+    "area": 185180
+  },
+  {
+    "name": "Fiji",
+    "code": "FJ",
+    "population": 900869,
+    "area": 18272
+  },
+  {
+    "name": "Aruba",
+    "code": "AW",
+    "population": 107566,
+    "area": 180
+  },
+  {
+    "name": "Netherlands",
+    "code": "NL",
+    "population": 18100436,
+    "area": 41865
+  },
+  {
+    "name": "Peru",
+    "code": "PE",
+    "population": 34350244,
+    "area": 1285216
+  },
+  {
+    "name": "Réunion",
+    "code": "RE",
+    "population": 896175,
+    "area": 2511
+  },
+  {
+    "name": "Botswana",
+    "code": "BW",
+    "population": 2359609,
+    "area": 582000
+  },
+  {
+    "name": "Afghanistan",
+    "code": "AF",
+    "population": 43844000,
+    "area": 652230
+  },
+  {
+    "name": "Serbia",
+    "code": "RS",
+    "population": 6567783,
+    "area": 77589
+  },
+  {
+    "name": "Czechia",
+    "code": "CZ",
+    "population": 10882341,
+    "area": 78865
+  },
+  {
+    "name": "Dominica",
+    "code": "DM",
+    "population": 67408,
+    "area": 751
+  },
+  {
+    "name": "Poland",
+    "code": "PL",
+    "population": 37392000,
+    "area": 312679
+  },
+  {
+    "name": "Benin",
+    "code": "BJ",
+    "population": 13224860,
+    "area": 112622
+  },
+  {
+    "name": "Moldova",
+    "code": "MD",
+    "population": 2749076,
+    "area": 33847
+  },
+  {
+    "name": "Russia",
+    "code": "RU",
+    "population": 146028325,
+    "area": 17098246
+  },
+  {
+    "name": "Saint Barthélemy",
+    "code": "BL",
+    "population": 10562,
+    "area": 21
+  },
+  {
+    "name": "Indonesia",
+    "code": "ID",
+    "population": 284438782,
+    "area": 1904569
+  },
+  {
+    "name": "Nicaragua",
+    "code": "NI",
+    "population": 6803886,
+    "area": 130373
+  },
+  {
+    "name": "Armenia",
+    "code": "AM",
+    "population": 3076200,
+    "area": 29743
+  },
+  {
+    "name": "Belarus",
+    "code": "BY",
+    "population": 9109280,
+    "area": 207600
+  },
+  {
+    "name": "Ethiopia",
+    "code": "ET",
+    "population": 111652998,
+    "area": 1104300
+  },
+  {
+    "name": "Costa Rica",
+    "code": "CR",
+    "population": 5309625,
+    "area": 51100
+  },
+  {
+    "name": "Jordan",
+    "code": "JO",
+    "population": 11734000,
+    "area": 89342
+  },
+  {
+    "name": "Germany",
+    "code": "DE",
+    "population": 83491249,
+    "area": 357114
+  },
+  {
+    "name": "Ecuador",
+    "code": "EC",
+    "population": 18103660,
+    "area": 276841
+  },
+  {
+    "name": "North Korea",
+    "code": "KP",
+    "population": 25950000,
+    "area": 120538
+  },
+  {
+    "name": "Iceland",
+    "code": "IS",
+    "population": 391810,
+    "area": 103000
+  },
+  {
+    "name": "South Sudan",
+    "code": "SS",
+    "population": 15786898,
+    "area": 619745
+  },
+  {
+    "name": "Malawi",
+    "code": "MW",
+    "population": 20734262,
+    "area": 118484
+  },
+  {
+    "name": "Burkina Faso",
+    "code": "BF",
+    "population": 24070553,
+    "area": 272967
+  },
+  {
+    "name": "DR Congo",
+    "code": "CD",
+    "population": 112832000,
+    "area": 2344858
+  },
+  {
+    "name": "Venezuela",
+    "code": "VE",
+    "population": 28517000,
+    "area": 916445
+  },
+  {
+    "name": "Brunei",
+    "code": "BN",
+    "population": 455500,
+    "area": 5765
+  },
+  {
+    "name": "Paraguay",
+    "code": "PY",
+    "population": 6109644,
+    "area": 406752
+  },
+  {
+    "name": "Bulgaria",
+    "code": "BG",
+    "population": 6437360,
+    "area": 110879
+  }
+]

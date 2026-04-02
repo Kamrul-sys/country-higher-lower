@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css?v=2">
+
+    <title>Country Higher or Lower</title>
+</head>
+
+<body>
+
+    <div id="pageWrap">
+
+        <h1>Country Higher or Lower</h1>
+
+        <p id="score">Score: 0</p>
+
+        <button id="startBtn">Start Game</button>
+
+        <div id="game" style="display: none;">
+
+            <div class="container">
+
+                <div class="card">
+                    <img id="leftImg" src="" alt="Left country flag">
+                    <p id="leftName">...</p>
+                    <p id="leftStat">Population: ...</p>
+                    <button id="leftBtn">Choose Left</button>
+                </div>
+
+                <div class="card">
+                    <img id="rightImg" src="" alt="Right country flag">
+                    <p id="rightName">...</p>
+                    <p id="rightStat">Population: ?</p>
+                    <button id="rightBtn">Choose Right</button>
+                </div>
+
+            </div>
+
+            <p id="result"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js?v=2"></script>
+
+</body>
+</html>
