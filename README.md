@@ -1,6 +1,7 @@
 # Country Higher or Lower Game
 
 A simple browser game where you compare two countries and guess which one has the higher population.
+https://kamrul-sys.github.io/country-higher-lower/
 
 ## How it works
 
