@@ -1,33 +1,37 @@
-# Country Higher or Lower Game
+# Country Higher or Lower
 
-A simple browser game where you compare two countries and guess which one has the higher population.
+Country Higher or Lower is a small browser game where you compare two countries and guess which one has the higher population.
+
+You can play the GitHub Pages version here:
+
 https://kamrul-sys.github.io/country-higher-lower/
 
-## How it works
+You can also play it on my blog here:
 
-- Two countries are displayed
-- One population is shown, the other is hidden
-- Guess which country has the higher population
-- Score increases with each correct answer
+https://kami-media.blogspot.com/p/country-higher-or-lower-game-play-free.html
 
-## Data Source
+I made this as a JavaScript web game and as another experiment with API-based data. The basic idea is simple: the game shows two countries, reveals one population number, and asks you to guess whether the other country has a higher or lower population.
 
-Country data is based on the REST Countries API:
+The country data is based on the REST Countries API:
+
 https://restcountries.com/
 
-The dataset was fetched and converted into a local JSON file for performance and stability.
+Instead of requesting the API during every round, the country data was fetched beforehand and converted into a local JSON file. This makes the game faster and more stable, especially compared to relying on live API calls during gameplay.
 
-## Flag Images
+The flag images are loaded from FlagCDN:
 
-Flag images are loaded dynamically from:
 https://flagcdn.com/
 
-Country flags are displayed using ISO 3166-1 alpha-2 country codes.
+The game uses ISO 3166-1 alpha-2 country codes to match countries with their flag images.
+
+I wrote more about this project here:
+
+https://kami-media.blogspot.com/2026/04/i-built-country-higher-or-lower-game.html
+
+More of my projects are collected here:
+
+https://kami-media.blogspot.com/p/projects.html
 
 ## Disclaimer
 
-This project is for educational purposes and demonstrates working with APIs, JSON datasets, and browser-based game logic.
-
-## License
-
-This project is open for learning and experimentation.
+This project was made for learning and experimentation. It demonstrates working with APIs, local JSON datasets, dynamic flag images, and simple browser-based game logic.
